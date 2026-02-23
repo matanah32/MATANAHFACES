@@ -1,0 +1,26 @@
+CMake Error at /opt/cmake/cmake-3.22.1/share/cmake-3.22/Modules/CMakeTestCCompiler.cmake:69 (message):
+  The C compiler
+
+    "/opt/android_sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang"
+
+  is not able to compile a simple test program.
+
+  It fails with the following output:
+
+    Change Dir: /storage/internal_new/project/MATANAHFACES/sdk/.cxx/Debug/5tz6110v/arm64-v8a/CMakeFiles/CMakeTmp
+    
+    Run Build Command(s):/opt/cmake/cmake-3.22.1/bin/ninja cmTC_9bf37 && [1/2] Building C object CMakeFiles/cmTC_9bf37.dir/testCCompiler.c.o
+    FAILED: CMakeFiles/cmTC_9bf37.dir/testCCompiler.c.o 
+    /opt/android_sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -o CMakeFiles/cmTC_9bf37.dir/testCCompiler.c.o -c /storage/internal_new/project/MATANAHFACES/sdk/.cxx/Debug/5tz6110v/arm64-v8a/CMakeFiles/CMakeTmp/testCCompiler.c
+    /bin/sh: 1: /opt/android_sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang: not found
+    ninja: build stopped: subcommand failed.
+    
+    
+
+  
+
+  CMake will not be able to correctly generate this project.
+Call Stack (most recent call first):
+  CMakeLists.txt:3 (project)
+
+

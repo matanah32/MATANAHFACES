@@ -1,0 +1,27 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml:1:1-4:12
+INJECTED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml:1:1-4:12
+INJECTED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml:1:1-4:12
+	package
+		INJECTED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml
+		ADDED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml:2:17-37
+		INJECTED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml
+	xmlns:android
+		ADDED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml:1:11-69
+application
+ADDED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml:3:5-20
+uses-sdk
+INJECTED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml
+INJECTED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml
+INJECTED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml
+INJECTED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml
+		ADDED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml
+		INJECTED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml
+		ADDED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml
+		INJECTED from /storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml

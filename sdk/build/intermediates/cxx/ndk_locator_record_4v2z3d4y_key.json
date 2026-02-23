@@ -1,0 +1,8 @@
+{
+  "ndkVersionFromDsl": "25.1.8937393",
+  "sdkFolder": "/opt/android_sdk",
+  "sideBySideNdkFolderNames": [
+    "25.1.8937393",
+    "27.3.13750724"
+  ]
+}

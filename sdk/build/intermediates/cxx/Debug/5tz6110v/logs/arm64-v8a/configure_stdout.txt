@@ -1,0 +1,9 @@
+-- The C compiler identification is unknown
+-- The CXX compiler identification is unknown
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - failed
+-- Check for working C compiler: /opt/android_sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang
+-- Check for working C compiler: /opt/android_sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang - broken
+-- Configuring incomplete, errors occurred!
+See also "/storage/internal_new/project/MATANAHFACES/sdk/.cxx/Debug/5tz6110v/arm64-v8a/CMakeFiles/CMakeOutput.log".
+See also "/storage/internal_new/project/MATANAHFACES/sdk/.cxx/Debug/5tz6110v/arm64-v8a/CMakeFiles/CMakeError.log".

@@ -1,0 +1,11 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="org.opencv" >
+4
+5    <uses-sdk android:minSdkVersion="29" />
+5-->/storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml
+6    <!-- Remove package="org.opencv" -->
+7    <application />
+7-->/storage/internal_new/project/MATANAHFACES/sdk/java/AndroidManifest.xml:3:5-20
+8
+9</manifest>
